@@ -24,7 +24,6 @@
 ### Sprint 2
 | ID           | Nombre    | Resumen | Tareas | Estimación | 
 |-------------------|-------------|---------|---------------| ---------------|
-
 | HU04 | Consultar la información detallada de un artista|        Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él      | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> |
 | HU05 | Consultar listado de coleccionistas|      Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese        | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> |
 | HY06| Consultar la información detallada de coleccionista |  Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br />|
