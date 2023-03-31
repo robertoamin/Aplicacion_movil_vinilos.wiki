@@ -1,7 +1,7 @@
 Welcome to the Aplicacion_movil_vinilos wiki!
 
 
-### Miembros del Grupo :
+### Miembros del Grupo
 | # | Nombres | Correo |
 |---|---------------|---------------|
 | 1 | Andres Ulloa | a.ulloar  |
