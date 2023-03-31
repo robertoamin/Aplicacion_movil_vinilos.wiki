@@ -3,7 +3,7 @@
 ## Producto
 
 | ID           | Nombre    | Resumen | Tareas | Estimación | 
-|-------------------|-------------|---------------|---------------| ---------------|
+|-------------------|-------------|---------|---------------| ---------------|
 | HU01  |Consultar catálogo de álbumes    | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan            | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br />|
 | HU02        | Consultar la información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él           | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> |
 | HU03 | Consultar el listado de artistas |        Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan      | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> |
