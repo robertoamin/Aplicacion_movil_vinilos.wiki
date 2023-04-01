@@ -9,7 +9,10 @@
     <tr><td rowspan="3">Criterios de aceptación</td><td>La lista de coleccionistas debe ser clara y fácil de leer, con información relevante sobre cada   coleccionista, como su nombre e identificación</td></tr>
     <tr><td>Los coleccionistas deben estar ordenados de manera lógica, ya sea alfabéticamente o por algún otro criterio relevante.</td></tr>
     <tr><td>Los detalles de contacto del coleccionista, como su correo electrónico o número de teléfono, deben estar disponibles para que el usuario pueda contactarlos directamente.</td></tr>
-    <tr><td>Mockups</td><td></td></tr>
+    <tr><td>Mockups</td><td>![Mockup](https://user-images.githubusercontent.com/111321436/229313248-b1be3486-bfb7-4691-9b62-da2ce39fe463.png)
+
+
+</td></tr>
     <tr><td>Autor</td><td>@AndresFUlloa</td></tr>
   </tbody>
 </table>
