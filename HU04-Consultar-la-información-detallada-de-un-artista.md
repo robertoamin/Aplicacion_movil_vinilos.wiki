@@ -7,7 +7,7 @@
 |                         |  |
 |                         |  |
 |                         |  |
-| Mockups                 | ![mock2-crear_editar_competidor](https://user-images.githubusercontent.com/111257395/186795840-a0b6ea9c-e47d-4b98-87fa-a7b6c71d12c2.png)|
+| Mockups                 |  ![image](https://user-images.githubusercontent.com/111555319/229392024-fb82c343-7830-4b35-b783-4bc9221a511f.png)|
 | Autor                   | @japardor1                                                             |
 
 
