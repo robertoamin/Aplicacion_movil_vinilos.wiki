@@ -38,7 +38,7 @@
 # Diseño UX/UI
 
 Se anexa flujo en figma, por favor dar al boten de play en la parte superir derecha para iniciar el prototipo
-[Figma](https://www.figma.com/file/kGJP4unJ4seoCcrzqWVGkv/Vinilos?node-id=0%3A1&t=uzngmtAeHxOzrdRx-1)
+click aqui: [Figma](https://www.figma.com/file/kGJP4unJ4seoCcrzqWVGkv/Vinilos?node-id=0%3A1&t=uzngmtAeHxOzrdRx-1)
 
 
 # Retrospectiva
