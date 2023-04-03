@@ -39,6 +39,8 @@
 
 Se anexa flujo en figma, por favor dar al boten de play en la parte superir derecha para iniciar el prototipo
 click aqui: [Figma](https://www.figma.com/file/kGJP4unJ4seoCcrzqWVGkv/Vinilos?node-id=0%3A1&t=uzngmtAeHxOzrdRx-1)
+pantallas: 
+![pantallas completas app](https://user-images.githubusercontent.com/111446386/229393492-bf8ac1c6-5067-4c7c-bf50-6331b9d8e3cc.jpg)
 
 
 # Retrospectiva
