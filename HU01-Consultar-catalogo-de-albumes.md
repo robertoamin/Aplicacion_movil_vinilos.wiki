@@ -3,10 +3,11 @@
 |-------------------------|---------------------------------------------------------------------------|
 | Nombre                  | Consultar catalogo de albumes |
 | Descripción             | Como Usuario visitante quiero el detalle de un album, para ampliar la informacion sobre el |
-| Criterios de aceptación | Se debe visualizar los campos disponibles de informacion como: Cover, Nombre, descripcion, release date  |
-|                         | Debe existir un boton de regresar al menu principal |
-|                         |  |
-|                         |  |
+| Criterios de aceptación | Se debe visualizar los campos disponibles de informacion como: Nombre, descripcion, release date  |
+|                         | Se debe mantener la navegacion |
+|                         | Se debe poder visualizar el cover de cada album en listado |
+|                         | Se debe mostrar el boton de crear en caso de ser coleccionista |
+| | Se debe ocultar el boton de crear para los usuarios |
 | Mockups                 | ![wireframe catalogo albumes](https://user-images.githubusercontent.com/111446386/229392139-fa825bb9-31e0-409c-bb99-dbc24842dd31.jpg)|
 | Autor                   | @jesusdiazdiaz                                                             |
 
