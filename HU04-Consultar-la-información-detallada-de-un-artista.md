@@ -14,10 +14,10 @@
 ### _Revisión_
 | Criterio          | Comentario                                         | Realizado por           |
 |-------------------|----------------------------------------------------|-------------------------|
-| Completo          | Cubre totalmente la funcionalidad descrita de visualizar el detalle del album | @robertoamin      |
-| Consistente       | No presenta inconsistencias, se entiende el proposito el cual es visualizar un album en el sistema | @robertoamin            |
+| Completo          | Cubre totalmente la funcionalidad descrita de visualizar el detalle requerido de un artista | @robertoamin      |
+| Consistente       | No presenta inconsistencias, se entiende el proposito el cual es visualizar un artista | @robertoamin            |
 | Negociable        | La historia es completamente necesaria para los objetivos del proyecto                           | @robertoamin             |
-| Valiosa           | La historia es sumamente valiosa, porque genera valor al usuario al permitir ver la informacion detallada de un album           | @robertoamin            |
+| Valiosa           | La historia es sumamente valiosa, porque genera valor al usuario al permitir ver la informacion detallada de un artista          | @robertoamin            |
 | Estimable         | Se puede tener una noción de tiempo para realizar esta historia                   | @robertoamin             |
-| Pequeña           | Es una HU simple y pequeña                         | @robertoamin             |
-| Comprobable       | Se puede comprobar al visualizar la infromacion vs los disponibles en la base de datos                                 | @robertoamin             |
+| Pequeña           | Es una HU simple y pequeña maximo 2 dias                    | @robertoamin             |
+| Comprobable       | Se puede comprobar al visualizar la informacion vs los disponibles en la base de datos                                 | @robertoamin             |
