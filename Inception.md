@@ -37,7 +37,7 @@
 
 # Diseño UX/UI
 
-Se anexa flujo en figma, por favor dar al boten de play en la parte superir derecha para iniciar el prototipo
+Se anexa flujo en figma, por favor dar al boton ( play ) en la parte superior derecha para iniciar el Flujo prototipo
 click aqui: [Figma](https://www.figma.com/file/kGJP4unJ4seoCcrzqWVGkv/Vinilos?node-id=0%3A1&t=uzngmtAeHxOzrdRx-1)
 pantallas: 
 ![pantallas completas app](https://user-images.githubusercontent.com/111446386/229397794-16794634-650f-4597-baa5-c092508a5ced.jpg)
