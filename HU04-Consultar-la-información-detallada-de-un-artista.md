@@ -6,8 +6,8 @@
 | Criterios de aceptación | * la pantalla del detalle debe contar con la siguiente información : nombre artista , Imagen representativa y descripción    |                         | * la pantalla debe contar con un mecanismo para volver al menú principal |
 |                         |  |
 |                         |  |
-|                         |  |
-| Mockups                 |  ![image](https://user-images.githubusercontent.com/111555319/229392024-fb82c343-7830-4b35-b783-4bc9221a511f.png)|
+|      Mockups            | ![image](https://user-images.githubusercontent.com/111555319/229395071-641cc921-f814-415e-82d9-7e857506b241.png)|
+|                          |  |
 | Autor                   | @japardor1                                                             |
 
 
