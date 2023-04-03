@@ -33,7 +33,7 @@
 | ID           | Nombre    | Resumen | Tareas | Estimación | 
 |-------------------|-------------|---------|---------------| ---------------|
 | HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> | 2 |
-| HU10 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> | 2 |
+| HU08 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> | 2 |
 
 # Diseño UX/UI
 
