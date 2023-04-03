@@ -9,9 +9,8 @@
 |                         | Se debe mostrar un mensaje de exito al guardar el artista favorito con exito|
 | | Se debe mostrar un mensaje de error en caso que no se puedar guardar el nuevo artista|
 | | Se debe ocultar el boton de crear para los usuarios |
-| Mockups                 | 
-![image](https://user-images.githubusercontent.com/22481500/229397104-e861d48d-b855-427d-832a-d6e574b5bbe9.png)
-| ![image](https://user-images.githubusercontent.com/22481500/229397047-aaff8fe1-72d6-4662-9ca8-552f2cc07431.png)
+| Mockups                 | ![image](https://user-images.githubusercontent.com/22481500/229397104-e861d48d-b855-427d-832a-d6e574b5bbe9.png) | 
+| | ![image](https://user-images.githubusercontent.com/22481500/229397047-aaff8fe1-72d6-4662-9ca8-552f2cc07431.png) |
 | Autor                   | @jesusdiazdiaz                                                             |
 
 
