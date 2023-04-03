@@ -3,7 +3,7 @@
 |-------------------------|---------------------------------------------------------------------------|
 | Nombre                  | Consultar la información detallada de un artista |
 | Descripción             | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el. |
-| Criterios de aceptación | * la pantalla del detalle debe contar con la siguiente información : nombre artista , Imagen representativa y descripción    |                         | * la pantalla debe contar con un mecanismo para volver al menu principal
+| Criterios de aceptación | * la pantalla del detalle debe contar con la siguiente información : nombre artista , Imagen representativa y descripción    |                         | * la pantalla debe contar con un mecanismo para volver al menú principal |
 |                         |  |
 |                         |  |
 |                         |  |
