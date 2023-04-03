@@ -3,13 +3,13 @@
 |-------------------------|---------------------------------------------------------------------------|
 | Nombre                  | Crear un album|
 | Descripción             | Como Coleccionista quiero agregar un album al listado para ampliar una coleccion |
-| Criterios de aceptación | No se podrá crear un vehículo si alguno de los campos solicitados esta vacío  |
+| Criterios de aceptación | No se podrá crear un album si alguno de los campos solicitados esta vacío  |
 |                         | No se pueden crear 2 albumes con el mismo nombre, estos se deberán validar antes de grabar el nuevo album, en caso de un duplicado se emitirá mensaje indicado el error y solicitando modificar|
 |                         | El nombre no podrá tener menos de 3 caracteres |
 |                         | Los campos no podrán tener mas de 300 caracteres |
-|                         | Se deberá acceder desde la interfaz principal (botón: Crear Album) a una nueva ventana donde se solicitaran los campos nombre, descripcion, autor y se tendrá la opción de Guardar los datos en la base de datos de albumes o regresar a la pantalla anterior (interfaz principal) |
-|                         | Una vez se pulse la opción Guardar, se regresara la pantalla principal donde se vera el listado de albumes hasta ahora creados |
-| Mockups                 | ![mock2-crear_editar_competidor](https://user-images.githubusercontent.com/111257395/186795840-a0b6ea9c-e47d-4b98-87fa-a7b6c71d12c2.png)|
+|                         | Se deberá acceder desde el catalogo de albumes (botón: Crear) a una nueva ventana donde se solicitaran los campos nombre, descripcion, cover, release date, gender, record label y autor y se tendrá la opción de Guardar los datos en la base de datos de albumes o regresar a la pantalla anterior al cancelar la accion (catalogo de albumes) |
+|                         | Una vez se pulse la opción Guardar, se regresara la pantalla catalogo de albumes donde se vera el listado de albumes hasta ahora creados |
+| Mockups                 | ![wireframe crear album](https://user-images.githubusercontent.com/111446386/229391546-98b12748-268d-4c44-88a6-e20362337c5c.jpg)|
 | Autor                   | @robertoamin                                                             |
 
 
