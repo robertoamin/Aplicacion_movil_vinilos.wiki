@@ -3,11 +3,13 @@
 |-------------------------|---------------------------------------------------------------------------|
 | Nombre                  | Consultar la informacion detallada de un album |
 | Descripción             | Como Usuario visitante quiero el detalle de un album, para ampliar la informacion sobre el |
-| Criterios de aceptación | Se debe visualizar los campos disponibles de informacion como: Nombre, descripcion, autor  |
-|                         | Debe existir un boton de regresar al menu principal |
+| Criterios de aceptación | Se debe visualizar los campos disponibles de informacion como: Cover, Nombre, descripcion, gender, record label, autor  |
+|                         | Debe existir un boton de regresar al menu catalogo de albumes |
 |                         |  |
 |                         |  |
-| Mockups                 | ![mock2-crear_editar_competidor](https://user-images.githubusercontent.com/111257395/186795840-a0b6ea9c-e47d-4b98-87fa-a7b6c71d12c2.png)|
+| Mockups                 | 
+![wireframe detalle album](https://user-images.githubusercontent.com/111446386/229392590-ce86a4cb-e7a3-4d57-86a6-5e7a15a7f17e.jpg)
+|
 | Autor                   | @robertoamin                                                             |
 
 
