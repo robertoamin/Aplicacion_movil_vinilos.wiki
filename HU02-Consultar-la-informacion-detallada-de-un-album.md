@@ -7,9 +7,7 @@
 |                         | Debe existir un boton de regresar al menu catalogo de albumes |
 |                         |  |
 |                         |  |
-| Mockups                 | 
-![wireframe detalle album](https://user-images.githubusercontent.com/111446386/229392590-ce86a4cb-e7a3-4d57-86a6-5e7a15a7f17e.jpg)
-|
+| Mockups                 | ![wireframe detalle album](https://user-images.githubusercontent.com/111446386/229392590-ce86a4cb-e7a3-4d57-86a6-5e7a15a7f17e.jpg)|
 | Autor                   | @robertoamin                                                             |
 
 
