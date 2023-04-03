@@ -2,9 +2,9 @@
 | Identificador           | HU04                                                                    |
 |-------------------------|---------------------------------------------------------------------------|
 | Nombre                  | Consultar la información detallada de un artista |
-| Descripción             | Como Usuario visitante quiero ver el listado de artistas para escoger los que mas me interesen. |
-| Criterios de aceptación | * el listado debe contener los siguientes campos por cada artista: Nombre y géneros  |
-|                         | * Debe existir un botón de regresar al menú principal |
+| Descripción             | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el. |
+| Criterios de aceptación | * la pantalla del detalle debe contar con la siguiente información : nombre artista , Imagen representativa y descripción    |
+|                         |  |
 |                         |  |
 |                         |  |
 | Mockups                 | ![mock2-crear_editar_competidor](https://user-images.githubusercontent.com/111257395/186795840-a0b6ea9c-e47d-4b98-87fa-a7b6c71d12c2.png)|
