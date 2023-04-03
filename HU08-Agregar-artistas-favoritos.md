@@ -1,14 +1,17 @@
-### HU01
-| Identificador           | HU01                                                                    |
+### HU08
+| Identificador           | HU08                                                                    |
 |-------------------------|---------------------------------------------------------------------------|
-| Nombre                  | Consultar catalogo de albumes |
-| Descripción             | Como Usuario visitante quiero el detalle de un album, para ampliar la informacion sobre el |
-| Criterios de aceptación | Se debe visualizar los campos disponibles de informacion como: Nombre, descripcion, release date  |
-|                         | Se debe mantener la navegacion |
-|                         | Se debe poder visualizar el cover de cada album en listado |
-|                         | Se debe mostrar el boton de crear en caso de ser coleccionista |
+| Nombre                  | Agregar artistas favoritos |
+| Descripción             | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales|
+| Criterios de aceptación | Se debe mostrar el boton de agregar artista solo si es coleccionista  |
+|                         | No se debe mostrar el boton de agregar artista si se es usuario |
+|                         | Al dar click en agregar artista es redireccionado al formulario |
+|                         | Se debe mostrar un mensaje de exito al guardar el artista favorito con exito|
+| | Se debe mostrar un mensaje de error en caso que no se puedar guardar el nuevo artista|
 | | Se debe ocultar el boton de crear para los usuarios |
-| Mockups                 | ![wireframe catalogo albumes](https://user-images.githubusercontent.com/111446386/229392139-fa825bb9-31e0-409c-bb99-dbc24842dd31.jpg)|
+| Mockups                 | 
+![image](https://user-images.githubusercontent.com/22481500/229397104-e861d48d-b855-427d-832a-d6e574b5bbe9.png)
+![image](https://user-images.githubusercontent.com/22481500/229397047-aaff8fe1-72d6-4662-9ca8-552f2cc07431.png)|
 | Autor                   | @jesusdiazdiaz                                                             |
 
 
