@@ -3,7 +3,7 @@
 |-------------------------|---------------------------------------------------------------------------|
 | Nombre                  | Consultar la informacion detallada de un album |
 | Descripción             | Como Usuario visitante quiero el detalle de un album, para ampliar la informacion sobre el |
-| Criterios de aceptación | Se debe visualizar los campos disponibles de informacion como: Cover, Nombre, descripcion, gender, record label, autor  |
+| Criterios de aceptación | Se debe visualizar los campos disponibles de informacion como: Cover, Nombre, descripcion, gender, record label, artista  |
 |                         | Debe existir un boton de regresar al menu catalogo de albumes |
 |                         |  |
 |                         |  |
