@@ -6,10 +6,9 @@
   <tbody>
     <tr><td>Nombre</td><td>Consultar listado de coleccionistas</td></tr>
     <tr><td>Descripción</td><td>Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese</td></tr>
-    <tr><td rowspan="3">Criterios de aceptación</td><td>La lista de coleccionistas debe ser clara y fácil de leer, con información relevante sobre cada   coleccionista, como su nombre e identificación</td></tr>
+    <tr><td rowspan="2">Criterios de aceptación</td><td>La lista de coleccionistas debe ser clara y fácil de leer, con información relevante sobre cada   coleccionista, como su nombre e identificación</td></tr>
     <tr><td>Los coleccionistas deben estar ordenados de manera lógica, ya sea alfabéticamente o por algún otro criterio relevante.</td></tr>
-    <tr><td>Los detalles de contacto del coleccionista, como su correo electrónico o número de teléfono, deben estar disponibles para que el usuario pueda contactarlos directamente.</td></tr>
-    <tr><td>Mockups</td><td><img src="https://user-images.githubusercontent.com/111321436/229313438-ae83c194-70aa-43ee-8d5f-47ffaec519bc.png" alt="Mockup HU05">
+    <tr><td>Mockups</td><td><img src="https://user-images.githubusercontent.com/111321436/229393304-baa94cf5-7e6c-49a9-9f0c-f74e0b64db89.png" alt="Mockup HU05" height=400>
 
 
 </td></tr>
