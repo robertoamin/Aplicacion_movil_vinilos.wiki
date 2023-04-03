@@ -14,10 +14,10 @@
 ### _Revisión_
 | Criterio          | Comentario                                         | Realizado por           |
 |-------------------|----------------------------------------------------|-------------------------|
-| Completo          | Cubre totalmente la funcionalidad descrita de visualizar el detalle del album | @robertoamin      |
-| Consistente       | No presenta inconsistencias, se entiende el proposito el cual es visualizar un album en el sistema | @robertoamin            |
-| Negociable        | La historia es completamente necesaria para los objetivos del proyecto                           | @robertoamin             |
-| Valiosa           | La historia es sumamente valiosa, porque genera valor al usuario al permitir ver la informacion detallada de un album           | @robertoamin            |
-| Estimable         | Se puede tener una noción de tiempo para realizar esta historia                   | @robertoamin             |
+| Completo          | Cubre totalmente la funcionalidad descrita de visualizar el listado de artistas | @robertoamin      |
+| Consistente       | No presenta inconsistencias, se entiende el proposito el cual es visualizar los artistas | @robertoamin            |
+| Negociable        | La historia es susceptible a cambios para mejoras                           | @robertoamin             |
+| Valiosa           | La historia es sumamente valiosa, porque genera valor al usuario al permitir ver el listado de artistas          | @robertoamin            |
+| Estimable         | Se puede tener una noción de tiempo para realizar esta historia en maximo 2 dias                 | @robertoamin             |
 | Pequeña           | Es una HU simple y pequeña                         | @robertoamin             |
-| Comprobable       | Se puede comprobar al visualizar la infromacion vs los disponibles en la base de datos                                 | @robertoamin             |
+| Comprobable       | Se puede comprobar al visualizar la informacion vs los disponibles en la base de datos                                 | @robertoamin             |
