@@ -2,8 +2,8 @@
 | Identificador           | HU03                                                                    |
 |-------------------------|---------------------------------------------------------------------------|
 | Nombre                  | Consultar el listado de artistas |
-| Descripción             | Como Usuario visitante quiero el detalle de un album, para ampliar la informacion sobre el |
-| Criterios de aceptación | Se debe visualizar los campos disponibles de informacion como: Nombre, descripcion, autor  |
+| Descripción             | Como Usuario visitante quiero ver el listado de artistas para escoger los que mas me interesen. |
+| Criterios de aceptación |*  criterio 1  |
 |                         | Debe existir un boton de regresar al menu principal |
 |                         |  |
 |                         |  |
