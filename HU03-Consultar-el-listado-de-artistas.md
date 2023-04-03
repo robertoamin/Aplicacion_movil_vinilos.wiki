@@ -5,10 +5,9 @@
 | Descripción             | Como Usuario visitante quiero ver el listado de artistas para escoger los que mas me interesen. |
 | Criterios de aceptación | * el listado debe contener los siguientes campos por cada artista: Nombre y géneros  |
 |                         | * Debe existir un botón de regresar al menú principal |
-|                         | ![image](https://user-images.githubusercontent.com/111555319/229391884-4735a3d8-f5d9-4ce2-a4b6-e3597e77b9bb.png)
-|
+|   Mockups               | ![image](https://user-images.githubusercontent.com/111555319/229394747-d5c93869-64ce-40da-9b51-5fafb699d06a.png)|
 |                         |  |
-| Mockups                 |  |
+|                         |  |
 | Autor                   | @japardor1                                                             |
 
 
