@@ -11,7 +11,7 @@
 | [HU05](https://github.com/robertoamin/Aplicacion_movil_vinilos/wiki/HU05-Consultar-listado-de-coleccionistas) | Consultar listado de coleccionistas|      Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese        | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> | 5 |
 | [HU06](https://github.com/robertoamin/Aplicacion_movil_vinilos/wiki/HU06-Consultar-la-informacion-detallada-de-colleccionista)| Consultar la información detallada de coleccionista |  Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarrollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br />| 3 |
 | [HU07](https://github.com/robertoamin/Aplicacion_movil_vinilos/wiki/HU07-Crear-un-album#hu07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> | 2 |
-| [HU08](HU08-Agregar-artistas-favoritos) | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> | 2 |
+| HU10 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | * Detallar historia de usuario <br /> * Diseñar Wireframe <br /> * Desarrollar interfaz  <br />  * Integrar endpoint <br /> * Añadir pruebas unitarias <br /> * Añadir pruebas end-to-end <br /> | 2 |
 ### Estimación: Planning poker
 [planning poker HUs.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11117631/planning.poker.HUs.pdf)
 
@@ -40,7 +40,8 @@
 Se anexa flujo en figma, por favor dar al boten de play en la parte superir derecha para iniciar el prototipo
 click aqui: [Figma](https://www.figma.com/file/kGJP4unJ4seoCcrzqWVGkv/Vinilos?node-id=0%3A1&t=uzngmtAeHxOzrdRx-1)
 pantallas: 
-![pantallas completas app](https://user-images.githubusercontent.com/111446386/229393492-bf8ac1c6-5067-4c7c-bf50-6331b9d8e3cc.jpg)
+![pantallas completas app](https://user-images.githubusercontent.com/111446386/229397794-16794634-650f-4597-baa5-c092508a5ced.jpg)
+
 
 
 # Retrospectiva
