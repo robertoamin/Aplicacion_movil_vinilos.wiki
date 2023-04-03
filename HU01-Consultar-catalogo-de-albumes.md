@@ -7,9 +7,7 @@
 |                         | Debe existir un boton de regresar al menu principal |
 |                         |  |
 |                         |  |
-| Mockups                 | 
-![wireframe catalogo albumes](https://user-images.githubusercontent.com/111446386/229392139-fa825bb9-31e0-409c-bb99-dbc24842dd31.jpg)
-|
+| Mockups                 | ![wireframe catalogo albumes](https://user-images.githubusercontent.com/111446386/229392139-fa825bb9-31e0-409c-bb99-dbc24842dd31.jpg)|
 | Autor                   | @jesusdiazdiaz                                                             |
 
 
