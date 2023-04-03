@@ -3,11 +3,13 @@
 |-------------------------|---------------------------------------------------------------------------|
 | Nombre                  | Consultar catalogo de albumes |
 | Descripción             | Como Usuario visitante quiero el detalle de un album, para ampliar la informacion sobre el |
-| Criterios de aceptación | Se debe visualizar los campos disponibles de informacion como: Nombre, descripcion, autor  |
+| Criterios de aceptación | Se debe visualizar los campos disponibles de informacion como: Cover, Nombre, descripcion, release date  |
 |                         | Debe existir un boton de regresar al menu principal |
 |                         |  |
 |                         |  |
-| Mockups                 | ![mock2-crear_editar_competidor](https://user-images.githubusercontent.com/111257395/186795840-a0b6ea9c-e47d-4b98-87fa-a7b6c71d12c2.png)|
+| Mockups                 | 
+![wireframe catalogo albumes](https://user-images.githubusercontent.com/111446386/229392139-fa825bb9-31e0-409c-bb99-dbc24842dd31.jpg)
+|
 | Autor                   | @jesusdiazdiaz                                                             |
 
 
