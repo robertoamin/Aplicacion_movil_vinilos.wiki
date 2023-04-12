@@ -52,6 +52,7 @@ click aqui:
 https://www.figma.com/file/DwyqE2rpis7NLiAkLJgcgy/Vinilos?node-id=53798-27385&t=0gJPmrMhW1MyRKmT-0
 
 pantallas Mockup
+
 ![mockup flujo app vinilos](https://user-images.githubusercontent.com/111446386/231317442-a053cd97-d2e4-42b3-8659-be91652e0fd4.jpg)
 
 
