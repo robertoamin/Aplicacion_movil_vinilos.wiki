@@ -53,7 +53,8 @@ https://www.figma.com/file/DwyqE2rpis7NLiAkLJgcgy/Vinilos?node-id=53798-27385&t=
 
 pantallas Mockup
 
-![mockup flujo app vinilos](https://user-images.githubusercontent.com/111446386/231317442-a053cd97-d2e4-42b3-8659-be91652e0fd4.jpg)
+![mockup vinilos App](https://user-images.githubusercontent.com/111446386/231527953-3f44c155-41eb-47d8-a2ee-35f9e0eb557c.jpg)
+
 
 
 # Retrospectiva
