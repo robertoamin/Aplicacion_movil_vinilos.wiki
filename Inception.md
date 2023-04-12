@@ -37,7 +37,8 @@
 
 # Diseño UX/UI
 
-Se anexa flujo en figma, por favor dar al boton ( play ) en la parte superior derecha para iniciar el Flujo prototipo
+## Wireframe
+Se anexa draft wireframe en figma, por favor dar al boton ( play ) en la parte superior derecha para iniciar el Flujo prototipo
 click aqui: 
 [Figma](https://www.figma.com/file/kGJP4unJ4seoCcrzqWVGkv/Vinilos?node-id=0%3A1&t=uzngmtAeHxOzrdRx-1)
 
@@ -45,6 +46,13 @@ pantallas:
 
 ![pantallas completas app](https://user-images.githubusercontent.com/111446386/229397794-16794634-650f-4597-baa5-c092508a5ced.jpg)
 
+## Mockup
+Se anexa flujo en figma, por favor dar al boton ( play ) en la parte superior derecha para iniciar el Flujo prototipo
+click aqui: 
+https://www.figma.com/file/DwyqE2rpis7NLiAkLJgcgy/Vinilos?node-id=53798-27385&t=0gJPmrMhW1MyRKmT-0
+
+pantallas Mockup
+![mockup flujo app vinilos](https://user-images.githubusercontent.com/111446386/231317442-a053cd97-d2e4-42b3-8659-be91652e0fd4.jpg)
 
 
 # Retrospectiva
