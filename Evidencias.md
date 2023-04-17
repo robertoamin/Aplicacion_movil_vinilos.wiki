@@ -1,3 +1,9 @@
-# Acta Numero 001
-En esta acta se evidencia las actividades de planeación de la semana :  
+# Acta Número 001
+En esta acta se evidencia las actividades de planeación de la semana 1:
+  
 [ACTA Reunión 1.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11117655/ACTA.Reunion.1.pdf)
+
+# Acta Número 002
+En esta acta se evidencia las actividades de planeación de la semana 2:
+
+[ACTA Reunión 2.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11245260/ACTA.Reunion.2.pdf)
