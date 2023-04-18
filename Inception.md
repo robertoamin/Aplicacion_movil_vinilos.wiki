@@ -58,3 +58,4 @@ pantallas Mockup
 
 # Retrospectiva
 presentacion: https://uniandes-my.sharepoint.com/:p:/g/personal/r_amin_uniandes_edu_co/EZsZFDc3XTtOmOorhCrZxa8BOSaoFgC0IFpSShBC7Yc5jA?e=HWjOrj
+estrella de mar en Miro (como soporte): https://miro.com/app/board/uXjVPlJ2_vw=/
