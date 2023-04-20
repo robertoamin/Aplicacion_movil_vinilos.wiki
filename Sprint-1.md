@@ -9,6 +9,10 @@
 ## GitFlow
 
 # historias de usuario implementadas
+  HU01 Consultar Catalogo de Albumes: 
+  HU02 Consultar Detalle de Album: 
+  HU03 Consultar Listado de Artistas: 
+
 
 ## Diseño arquitectónico
 ## Estrategia de pruebas
@@ -17,5 +21,11 @@
 ### Script / Casos de prueba en Espresso
 ### Reportes de defectos
 ## Código de la app
+
+# Dailys Sprint #1
+  Daily #1: https://youtu.be/CucrhtLtkdE
+  Daily #2: 
+  Daily #3:
+  Daily #4:
 
 # Retrospectiva
