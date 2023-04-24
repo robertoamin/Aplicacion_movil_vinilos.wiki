@@ -9,3 +9,9 @@ En esta acta se evidencia las actividades de planeación de la semana 1:
 En esta acta se evidencia las actividades de planeación de la semana 2:
 
 [ACTA Reunión 2.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11245260/ACTA.Reunion.2.pdf)
+
+
+# Acta Número 003
+En esta acta se evidencia las actividades de planeación de la semana 3:
+
+[ACTA Reunión 3.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11305481/ACTA.Reunion.3.pdf)
