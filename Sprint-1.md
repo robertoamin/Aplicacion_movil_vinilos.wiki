@@ -7,6 +7,8 @@ https://github.com/users/robertoamin/projects/2
 
 ## Labels y milestones
 ## Issues
+https://github.com/robertoamin/Aplicacion_movil_vinilos/issues
+
 ## Wiki
 ## GitFlow
 
