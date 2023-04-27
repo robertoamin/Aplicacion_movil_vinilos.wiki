@@ -32,7 +32,7 @@ https://github.com/robertoamin/Aplicacion_movil_vinilos/issues
 # Dailys Sprint #1
   Daily #1: https://youtu.be/CucrhtLtkdE
 
-  Daily #2: 
+  Daily #2: https://youtu.be/dnUSug0s3T0
 
   Daily #3:
 
