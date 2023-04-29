@@ -23,9 +23,23 @@ https://github.com/robertoamin/Aplicacion_movil_vinilos/issues
 
 ## Diseño arquitectónico
 ## Estrategia de pruebas
+
+Se anexa documento con la estrategia de pruebas, donde se listan 30 casos de prueba en la parte final, En la parte superior de cada tabla de pasos asociados a cada caso de prueba, se encuentra el link al video que evidencia dicha prueba.  
+
+[Estrategia_Pruebas_Equipo_2.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11359922/Estrategia_Pruebas_Equipo_2.pdf)
+
+
+
+
 ## Artefactos de prueba
 ### Inventario
+
+Se anexa documento con la estrategia de pruebas (aparte anterior), donde se listan 30 casos de prueba en la parte final, En la parte superior de cada tabla de pasos asociados a cada caso de prueba, se encuentra el link al video que evidencia dicha prueba.  
+
 ### Script / Casos de prueba en Espresso
+Para este Sprint 1 se ejecutaron 6 casos de prueba y fueron manuales ya que tuvimos problemas con la configuracion de espresso, pues si bien funciono y subimos una primera configuracion al repo, no nos permitio hacer pruebas de navegacion entre ventanas, el solo prueba una ventana a la vez hasta donde pudimos avanzar.  
+Sin embargo anexamos el Script del unico caso de pruebas que alcanzamos a automatizar que fue listado de Albums (Aclaramos que este caso lo terminamos presentando en video como manual)
+
 ### Reportes de defectos
 ## Código de la app
 
