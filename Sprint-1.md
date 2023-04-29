@@ -41,6 +41,8 @@ Se anexa documento con la estrategia de pruebas, donde se listan 30 casos de pru
 
 Se anexa documento con la estrategia de pruebas (aparte anterior), donde se listan 30 casos de prueba en la parte final, En la parte superior de cada tabla de pasos asociados a cada caso de prueba, se encuentra el link al video que evidencia dicha prueba.  
 
+https://uniandes-my.sharepoint.com/:x:/g/personal/r_amin_uniandes_edu_co/ETTHKcNFzw5Juz-NhEt5IdkBJkunrjdftZ3Yb-LWgt9puQ?e=UtaUlN
+
 ### Script / Casos de prueba en Espresso
 Para este Sprint 1 se ejecutaron 6 casos de prueba y fueron manuales ya que tuvimos problemas con la configuracion de espresso, pues si bien funciono y subimos una primera configuracion al repo, no nos permitio hacer pruebas de navegacion entre ventanas, el solo prueba una ventana a la vez hasta donde pudimos avanzar.  
 Sin embargo anexamos el Script del unico caso de pruebas que alcanzamos a automatizar que fue listado de Albums (Aclaramos que este caso lo terminamos presentando en video como manual)
