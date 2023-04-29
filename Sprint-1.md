@@ -25,6 +25,7 @@ https://github.com/robertoamin/Aplicacion_movil_vinilos/issues
 Se anexo documento de arquitectura con las diferentes vistas del proyecto:
 
 [documento_arquitectura_vinilos.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11359972/documento_arquitectura_vinilos.pdf)
+https://uniandes-my.sharepoint.com/:b:/g/personal/r_amin_uniandes_edu_co/Eck06QzXUVVFk2URMgGsZ6kBjUTQHqPplrxNYgBtA4uCrg?e=LHUh0s
 
 
 ## Estrategia de pruebas
@@ -32,6 +33,7 @@ Se anexo documento de arquitectura con las diferentes vistas del proyecto:
 Se anexa documento con la estrategia de pruebas, donde se listan 30 casos de prueba en la parte final, En la parte superior de cada tabla de pasos asociados a cada caso de prueba, se encuentra el link al video que evidencia dicha prueba.  
 
 [Estrategia_Pruebas_Equipo_2.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11359922/Estrategia_Pruebas_Equipo_2.pdf)
+https://uniandes-my.sharepoint.com/:b:/g/personal/r_amin_uniandes_edu_co/EVykoJULYwVCjxbJYx1a960BGTX0NXaoDdoLuTzP9X8LOw?e=QfqdLW
 
 
 
