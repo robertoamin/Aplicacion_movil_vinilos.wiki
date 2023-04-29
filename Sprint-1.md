@@ -22,6 +22,11 @@ https://github.com/robertoamin/Aplicacion_movil_vinilos/issues
 
 
 ## Diseño arquitectónico
+Se anexo documento de arquitectura con las diferentes vistas del proyecto:
+
+[documento_arquitectura_vinilos.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11359972/documento_arquitectura_vinilos.pdf)
+
+
 ## Estrategia de pruebas
 
 Se anexa documento con la estrategia de pruebas, donde se listan 30 casos de prueba en la parte final, En la parte superior de cada tabla de pasos asociados a cada caso de prueba, se encuentra el link al video que evidencia dicha prueba.  
