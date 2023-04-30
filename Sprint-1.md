@@ -1,6 +1,10 @@
 # APK listo para instalar
 
+https://github.com/robertoamin/Aplicacion_movil_vinilos/releases
+
 # Repositorio
+https://github.com/robertoamin/Aplicacion_movil_vinilos
+
 ## README
 ## Tablero
 https://github.com/users/robertoamin/projects/2
@@ -52,13 +56,13 @@ Sin embargo anexamos el Script del unico caso de pruebas que alcanzamos a automa
 ### Reportes de defectos
 ## Código de la app
 
+https://github.com/robertoamin/Aplicacion_movil_vinilos/
+
 # Dailys Sprint #1
   Daily #1: https://youtu.be/CucrhtLtkdE
 
   Daily #2: https://youtu.be/dnUSug0s3T0
 
-  Daily #3:
 
-  Daily #4:
 
 # Retrospectiva
