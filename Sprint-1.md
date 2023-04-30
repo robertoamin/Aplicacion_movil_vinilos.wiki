@@ -18,12 +18,13 @@ https://github.com/robertoamin/Aplicacion_movil_vinilos/issues
 
 # historias de usuario implementadas:
 
-  HU01 Consultar Catalogo de Albumes: https://github.com/robertoamin/Aplicacion_movil_vinilos
+  HU01 Consultar Catalogo de Albumes: https://github.com/robertoamin/Aplicacion_movil_vinilos/tree/master/app/src/main/java/com/example/vinilos/ui/album
 
-  HU02 Consultar Detalle de Album: https://github.com/robertoamin/Aplicacion_movil_vinilos
+  HU02 Consultar Detalle de Album: 
+https://github.com/robertoamin/Aplicacion_movil_vinilos/tree/master/app/src/main/java/com/example/vinilos/ui/album
 
   HU03 Consultar Listado de Artistas: 
-
+https://github.com/robertoamin/Aplicacion_movil_vinilos/tree/master/app/src/main/java/com/example/vinilos/ui/band
 
 ## Diseño arquitectónico
 Se anexo documento de arquitectura con las diferentes vistas del proyecto:
