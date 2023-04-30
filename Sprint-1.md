@@ -70,6 +70,11 @@ https://github.com/robertoamin/Aplicacion_movil_vinilos/
 
   Daily #2: https://youtu.be/dnUSug0s3T0
 
+# Actas de Planeacion semanal Sptint 1
+
+[ACTA Reunión 3.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11362227/ACTA.Reunion.3.pdf)
+
+[ACTA Reunión 4.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11362230/ACTA.Reunion.4.pdf)
 
 
 # Retrospectiva
