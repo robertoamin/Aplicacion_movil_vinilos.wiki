@@ -2,6 +2,8 @@
 
 https://github.com/robertoamin/Aplicacion_movil_vinilos/releases
 
+Video del App corriendo: https://uniandes-my.sharepoint.com/:v:/g/personal/r_amin_uniandes_edu_co/Edc6XkdlxCtHioEQIo9nbDEB6HDKTVOEgrazz9D9mfqdHA?e=mmVrOB
+
 # Repositorio
 https://github.com/robertoamin/Aplicacion_movil_vinilos
 
