@@ -55,6 +55,9 @@ Para este Sprint 1 se ejecutaron 6 casos de prueba y fueron manuales ya que tuvi
 Sin embargo anexamos el Script del unico caso de pruebas que alcanzamos a automatizar que fue listado de Albums (Aclaramos que este caso lo terminamos presentando en video como manual)
 
 ### Reportes de defectos
+
+https://github.com/robertoamin/Aplicacion_movil_vinilos/issues/67
+
 ## Código de la app
 
 https://github.com/robertoamin/Aplicacion_movil_vinilos/
