@@ -79,4 +79,6 @@ https://github.com/robertoamin/Aplicacion_movil_vinilos/
 [ACTA Reunión 4.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11362230/ACTA.Reunion.4.pdf)
 
 
-# Retrospectiva
+# Retrospectiva Sprint 1
+
+https://uniandes-my.sharepoint.com/:p:/g/personal/r_amin_uniandes_edu_co/EWIp7CoPXu5Ag_tQ5XKaaz8BWDQyRFb295OBgTYjPQW5Ug?e=zou7m6
