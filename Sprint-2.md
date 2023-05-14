@@ -19,9 +19,18 @@ Se hace una micro-optimizacion de codigo, se anexa el antes y el despues:
 # historias de usuario implementadas
 ## Diseño arquitectónico
 ## Estrategia de pruebas
+
+https://uniandes-my.sharepoint.com/:b:/g/personal/r_amin_uniandes_edu_co/EfJPXVFlhQ1HtPP3tN79NgIBTDKkZ84aT9VmPF2uQ57U5w?e=FoNeuL
+
 ## Artefactos de prueba
 ### Inventario
+
+[Casos de uso Pruebas automatizadas_Sprint2.xlsx](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11472617/Casos.de.uso.Pruebas.automatizadas_Sprint2.xlsx)
+
+
 ### Script / Casos de prueba en Espresso
+
+
 ### Reportes de defectos
 ## Código de la app
 ### Dailys
