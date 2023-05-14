@@ -5,6 +5,11 @@
 ## Tablero
 ## Labels y milestones
 ## Issues
+
+Se hace una micro-optimizacion de codigo, se anexa el antes y el despues:
+[microOptimizacion App Vinilos.pptx](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11472503/microOptimizacion.App.Vinilos.pptx)
+
+
 ## Wiki
 ## GitFlow
 
