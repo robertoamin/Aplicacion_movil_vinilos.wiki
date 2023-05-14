@@ -25,8 +25,14 @@ Se hace una micro-optimizacion de codigo, se anexa el antes y el despues:
 Daily 1 Sprint2: 
 https://uniandes-my.sharepoint.com/personal/a_ulloar_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Fulloar%5Funiandes%5Fedu%5Fco%2FDocuments%2FAplicacionesMoviles%2Fvideo1418151578%2Emp4&ga=1
 
+Daily 2 Sprint 2:
+https://uniandes-my.sharepoint.com/personal/a_ulloar_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Fulloar%5Funiandes%5Fedu%5Fco%2FDocuments%2FAplicacionesMoviles%2FDaily%20Semana%206%2Emp4&ga=1
+
 Acta reunion semana 5: 
 [ACTA Reunión 5.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11415996/ACTA.Reunion.5.pdf)
+
+Acta reunion semana 6:
+[ACTA Reunión 6.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11472525/ACTA.Reunion.6.pdf)
 
 
 # Retrospectiva
