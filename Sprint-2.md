@@ -30,6 +30,7 @@ https://uniandes-my.sharepoint.com/:b:/g/personal/r_amin_uniandes_edu_co/EfJPXVF
 
 ### Script / Casos de prueba en Espresso
 
+https://github.com/robertoamin/Aplicacion_movil_vinilos/tree/develop/app/src/androidTest/java/com/example/vinilos
 
 ### Reportes de defectos
 ## Código de la app
