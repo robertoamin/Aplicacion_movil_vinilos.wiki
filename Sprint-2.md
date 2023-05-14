@@ -19,8 +19,11 @@ Se hace una micro-optimizacion de codigo, se anexa el antes y el despues:
 # historias de usuario implementadas
 
 En esta entrega se incluyen las siguientes:
+
 HU04 informacion detallada de un artista
+
 HU05 listado de coleccionistas
+
 HU07 Crear album
 
 ## Diseño arquitectónico
