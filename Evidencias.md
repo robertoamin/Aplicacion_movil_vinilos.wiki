@@ -26,3 +26,10 @@ En esta acta se evidencia las actividades de planeación de la semana 4:
 En esta acta se evidencia las actividades de planeación de la semana 5:
 
 [ACTA Reunión 5.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11392252/ACTA.Reunion.5.pdf)
+
+
+# Acta Número 006
+En esta acta se evidencia las actividades de planeación de la semana 6:
+
+[ACTA Reunión 6.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11472509/ACTA.Reunion.6.pdf)
+
