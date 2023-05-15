@@ -44,12 +44,13 @@ HU07 Crear album
 https://uniandes-my.sharepoint.com/:b:/g/personal/r_amin_uniandes_edu_co/EfJPXVFlhQ1HtPP3tN79NgIBTDKkZ84aT9VmPF2uQ57U5w?e=FoNeuL
 
 ## Artefactos de prueba
-### Inventario
+### Inventario 
 
-[Casos de uso Pruebas automatizadas_Sprint2.xlsx](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11472617/Casos.de.uso.Pruebas.automatizadas_Sprint2.xlsx)
+Se incluye links de videos: 
+[Casos de uso Pruebas automatizadas_Sprint2.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11473649/Casos.de.uso.Pruebas.automatizadas_Sprint2.pdf)
 
 
-### Script / Casos de prueba en Espresso
+### Script / Casos de prueba en Espresso (incluye links de videos)
 
 https://github.com/robertoamin/Aplicacion_movil_vinilos/tree/develop/app/src/androidTest/java/com/example/vinilos
 
