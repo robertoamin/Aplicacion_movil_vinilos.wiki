@@ -50,7 +50,7 @@ Se incluye links de videos:
 [Casos de uso Pruebas automatizadas_Sprint2.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11473649/Casos.de.uso.Pruebas.automatizadas_Sprint2.pdf)
 
 
-### Script / Casos de prueba en Espresso (incluye links de videos)
+### Script / Casos de prueba en Espresso (codigo)
 
 https://github.com/robertoamin/Aplicacion_movil_vinilos/tree/develop/app/src/androidTest/java/com/example/vinilos
 
