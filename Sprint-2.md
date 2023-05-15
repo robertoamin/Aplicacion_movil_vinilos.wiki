@@ -4,6 +4,9 @@ https://github.com/robertoamin/Aplicacion_movil_vinilos/releases/tag/v2.0
 
 # Repositorio
 ## README
+
+https://github.com/robertoamin/Aplicacion_movil_vinilos/blob/master/README.md
+
 ## Tablero
 
 https://github.com/users/robertoamin/projects/2/views/1
