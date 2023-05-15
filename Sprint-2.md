@@ -1,5 +1,7 @@
 # APK listo para instalar
 
+https://github.com/robertoamin/Aplicacion_movil_vinilos/releases/tag/v2.0
+
 # Repositorio
 ## README
 ## Tablero
