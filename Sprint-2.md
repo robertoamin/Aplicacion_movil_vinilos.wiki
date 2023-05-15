@@ -3,6 +3,9 @@
 https://github.com/robertoamin/Aplicacion_movil_vinilos/releases/tag/v2.0
 
 # Repositorio
+
+https://github.com/robertoamin/Aplicacion_movil_vinilos
+
 ## README
 
 https://github.com/robertoamin/Aplicacion_movil_vinilos/blob/master/README.md
@@ -15,7 +18,11 @@ https://github.com/users/robertoamin/projects/2/views/1
 ## Issues
 
 Se hace una micro-optimizacion de codigo, se anexa el antes y el despues:
-[microOptimizacion App Vinilos.pptx](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11472503/microOptimizacion.App.Vinilos.pptx)
+[microOptimizacion App Vinilos.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11473627/microOptimizacion.App.Vinilos.pdf)
+
+Se hace un perfilamiento de codigo, se anexa el antes y el despues:
+[Perfilamiento del App Vinilos.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11473630/Perfilamiento.del.App.Vinilos.pdf)
+
 
 
 ## Wiki
