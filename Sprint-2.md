@@ -39,6 +39,10 @@ HU05 listado de coleccionistas
 HU07 Crear album
 
 ## Diseño arquitectónico
+
+[documento_arquitectura_vinilos_sprint_2.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11473727/documento_arquitectura_vinilos_sprint_2.pdf)
+
+
 ## Estrategia de pruebas
 
 https://uniandes-my.sharepoint.com/:b:/g/personal/r_amin_uniandes_edu_co/EfJPXVFlhQ1HtPP3tN79NgIBTDKkZ84aT9VmPF2uQ57U5w?e=FoNeuL
