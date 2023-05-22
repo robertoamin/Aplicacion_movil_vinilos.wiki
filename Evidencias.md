@@ -33,3 +33,7 @@ En esta acta se evidencia las actividades de planeación de la semana 6:
 
 [ACTA Reunión 6.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11472509/ACTA.Reunion.6.pdf)
 
+# Acta Número 007
+En esta acta se evidencia las actividades de planeación de la semana 7:
+
+[ACTA Reunión 7.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11526328/ACTA.Reunion.7.pdf)
