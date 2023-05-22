@@ -74,4 +74,8 @@ Acta reunion semana 6:
 [ACTA Reunión 6.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11472525/ACTA.Reunion.6.pdf)
 
 
-# Retrospectiva
+# Retrospectiva Sprint 2
+
+[Retrospectiva Sprint 2 Grupo 2.pptx](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11526331/Retrospectiva.Sprint.2.Grupo.2.pptx)
+
+
