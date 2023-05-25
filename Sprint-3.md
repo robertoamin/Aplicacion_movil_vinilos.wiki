@@ -21,7 +21,20 @@ Se realizo un test lab de la aplicacion Vinilos en Firebase, se anexan los resul
 ### Reportes de defectos
 ## Código de la app
 
+### Dailys
+Daily 1 Sprint3: 
 
 https://uniandes-my.sharepoint.com/personal/a_ulloar_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Fulloar%5Funiandes%5Fedu%5Fco%2FDocuments%2FAplicacionesMoviles%2FDaily%20Semana%208%2Emp4&ga=1
+
+Daily 2 Sprint3:
+
+https://uniandes-my.sharepoint.com/personal/a_ulloar_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Fulloar%5Funiandes%5Fedu%5Fco%2FDocuments%2FAplicacionesMoviles%2FDaily%20Semana%207%2Emp4&ga=1
+
+Acta #7: 
+[ACTA Reunión 7.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11560656/ACTA.Reunion.7.pdf)
+
+Acta #8:
+[ACTA Reunión 8.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11560657/ACTA.Reunion.8.pdf)
+
 
 # Retrospectiva
