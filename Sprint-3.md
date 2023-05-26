@@ -14,6 +14,11 @@ Se realizo un test lab de la aplicacion Vinilos en Firebase, se anexan los resul
 
 [TestLab Vinilos.pptx](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11526375/TestLab.Vinilos.pptx)
 
+Se realizo 2 test con Mokey ADB:
+
+1. https://uniandes-my.sharepoint.com/personal/a_ulloar_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Fulloar%5Funiandes%5Fedu%5Fco%2FDocuments%2FAplicacionesMoviles%2FAutomatedTests%2Fmonkey%5Ftest%5F1%2Emp4&ga=1
+
+2. https://uniandes-my.sharepoint.com/personal/a_ulloar_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Fulloar%5Funiandes%5Fedu%5Fco%2FDocuments%2FAplicacionesMoviles%2FAutomatedTests%2Fmonkey%5Ftest%5F2%2Emp4&ga=1
 
 # historias de usuario implementadas
 ## Diseño arquitectónico
