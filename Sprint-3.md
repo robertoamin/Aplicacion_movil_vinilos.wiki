@@ -7,6 +7,10 @@
 
 [Accesibilidad App Vinilos.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11560832/Accesibilidad.App.Vinilos.pdf)
 
+Revision de accesibilidad con Accesibility Scanner: 
+[results_Vinilos_2023-05-24-210913.zip](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11571004/results_Vinilos_2023-05-24-210913.zip)
+
+
 ## Issues
 ## TestLab Aplicacion
 
