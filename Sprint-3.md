@@ -35,6 +35,8 @@ El log de la prueba se anexa a continuacion:
 
 # historias de usuario implementadas
 ## Diseño arquitectónico
+[documento_arquitectura_vinilos_sprint_3.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11582416/documento_arquitectura_vinilos_sprint_3.pdf)
+
 ## Estrategia de pruebas
 ## Artefactos de prueba
 ### Inventario
