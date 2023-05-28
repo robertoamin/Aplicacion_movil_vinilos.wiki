@@ -66,6 +66,9 @@ El log de la prueba se anexa a continuacion:
 https://github.com/robertoamin/Aplicacion_movil_vinilos/tree/master/app/src/androidTest/java/com/example/vinilos
 
 ### Reportes de defectos
+
+Durante la ejecución de este Sprint, se ejecutaron las diversas pruebas tanto automation como manuales y de reconocimento, pero no se encontraron nuevos issues. 
+
 ## Código de la app
 
 https://github.com/robertoamin/Aplicacion_movil_vinilos
