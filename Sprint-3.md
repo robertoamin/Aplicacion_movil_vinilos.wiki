@@ -67,6 +67,8 @@ https://github.com/robertoamin/Aplicacion_movil_vinilos/tree/master/app/src/andr
 ### Reportes de defectos
 ## Código de la app
 
+https://github.com/robertoamin/Aplicacion_movil_vinilos
+
 ### Dailys
 Daily 1 Sprint3: 
 
