@@ -32,11 +32,12 @@ Micro-Optimizaciones:
 [microOptimizacion App Vinilos_Sprint_3.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11582424/microOptimizacion.App.Vinilos_Sprint_3.pdf)
 
 
-## TestLab Aplicacion
+## Analisis de Desempeño Aplicacion
 
 Se realizo un test lab de la aplicacion Vinilos en Firebase, se anexan los resultados:
 
-[TestLab Vinilos.pptx](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11526375/TestLab.Vinilos.pptx)
+[TestLab Vinilos.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11584997/TestLab.Vinilos.pdf)
+
 
 Se realizo 2 test con Monkey ADB:
 El log de la prueba se anexa a continuacion: 
