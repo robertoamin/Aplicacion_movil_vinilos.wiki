@@ -44,8 +44,14 @@ El log de la prueba se anexa a continuacion:
 [documento_arquitectura_vinilos_sprint_3.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11582416/documento_arquitectura_vinilos_sprint_3.pdf)
 
 ## Estrategia de pruebas
+
+[Estrategia_Pruebas_Equipo_2_Sprint_3.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11583560/Estrategia_Pruebas_Equipo_2_Sprint_3.pdf)
+
 ## Artefactos de prueba
 ### Inventario
+
+[Casos de uso Pruebas automatizadas_Sprint_3.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11583563/Casos.de.uso.Pruebas.automatizadas_Sprint_3.pdf)
+
 ### Script / Casos de prueba en Espresso
 ### Reportes de defectos
 ## Código de la app
@@ -66,4 +72,3 @@ Acta #8:
 [ACTA Reunión 8.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11560657/ACTA.Reunion.8.pdf)
 
 
-# Retrospectiva
