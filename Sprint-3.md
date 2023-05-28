@@ -7,6 +7,7 @@ https://github.com/robertoamin/Aplicacion_movil_vinilos/blob/master/README.md
 
 ## Tablero
 
+https://github.com/users/robertoamin/projects/2
 
 ## Accesibilidad Aplicacion:
 
