@@ -59,6 +59,9 @@ El log de la prueba se anexa a continuacion:
 [Casos de uso Pruebas automatizadas_Sprint_3.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11583563/Casos.de.uso.Pruebas.automatizadas_Sprint_3.pdf)
 
 ### Script / Casos de prueba en Espresso
+
+https://github.com/robertoamin/Aplicacion_movil_vinilos/tree/master/app/src/androidTest/java/com/example/vinilos
+
 ### Reportes de defectos
 ## Código de la app
 
