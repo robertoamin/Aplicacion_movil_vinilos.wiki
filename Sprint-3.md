@@ -2,7 +2,12 @@
 
 # Repositorio
 ## README
+
+https://github.com/robertoamin/Aplicacion_movil_vinilos/blob/master/README.md
+
 ## Tablero
+
+
 ## Accesibilidad Aplicacion:
 
 [Accesibilidad App Vinilos.pdf](https://github.com/robertoamin/Aplicacion_movil_vinilos/files/11560832/Accesibilidad.App.Vinilos.pdf)
